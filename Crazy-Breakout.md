@@ -24,4 +24,4 @@ Se utilizaron listas para almacenar las posiciones de cada bloque y asi identifi
 
 
 * [Jira](https://spaceinvaderstec.atlassian.net/jira/software/projects/BREAK/boards/4)
-* [Diagrama de clases](https://ibb.co/FXkRVVx)
+* [Diagrama de clases](https://ibb.co/S0PGzRH)
