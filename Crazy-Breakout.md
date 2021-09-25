@@ -17,6 +17,11 @@ Para la bola:
 -El método movimiento, nos ayuda a determinar el movimiento de la bola y detectar la colisión con la raqueta.
 -Las variables velocidadX y velocidadY, como su nombre lo indica, determinan la velocidad que tendrá la bola en el juego y la variable golpe nos retorna un true o false dependiendo si la bola colisiona con algún objeto.
 
+Para los bloques: 
+En la clase juego se realiza la creacion de los bloques, por medio de una funcion random (con numeros del 1 al 5) se eligen los bloques comunes, triples, dobles, profundos y sorpresa. La colision de los bloques se realizó en el metodo movimiento de la bola, anteriormente mencionado. 
+Para la clasificacion de los bloques se utilizo un metodo llamado Clasificion, el cual dependiento el numero random anteriormente dicho, se clasifica respectivamente a sus bloques. 
+Se utilizaron listas para almacenar las posiciones de cada bloque y asi identificarlos cuando la bola colisiona con cada uno, y se utilizo un iterador para recorrer dichas listas, ademas, se hizo uso del puntero para acceder al elemento de las listas y asi poder utilizar las posiciones almacenadas en ellas
+
 
 *[Jira](https://spaceinvaderstec.atlassian.net/jira/software/projects/BREAK/boards/4)
 *[Diagrama de clases](https://lucid.app/lucidchart/ef749fe1-a87b-436e-b738-aa5054fde3f7/edit?beaconFlowId=E4B6D4BF7E0F898A&page=0_0#)
