@@ -23,5 +23,5 @@ Para la clasificacion de los bloques se utilizo un metodo llamado Clasificion, e
 Se utilizaron listas para almacenar las posiciones de cada bloque y asi identificarlos cuando la bola colisiona con cada uno, y se utilizo un iterador para recorrer dichas listas, ademas, se hizo uso del puntero para acceder al elemento de las listas y asi poder utilizar las posiciones almacenadas en ellas
 
 
-*[Jira](https://spaceinvaderstec.atlassian.net/jira/software/projects/BREAK/boards/4)
-*[Diagrama de clases](https://ibb.co/FXkRVVx)
+* [Jira](https://spaceinvaderstec.atlassian.net/jira/software/projects/BREAK/boards/4)
+* [Diagrama de clases](https://ibb.co/FXkRVVx)
