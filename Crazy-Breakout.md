@@ -11,6 +11,12 @@ Para la raqueta se crearon los métodos(movIzq, movDer, disparo, reducirRaqueta 
 -Las variables ancho y largo son de tipo int, las cuales indican las medidas iniciales de la raqueta y nuevoAncho es utilizada para poder reducir o aumentar el tamaño de la raqueta.
 -La variable velocidad proporciona la velocidad que tendrá la raqueta. 
 
+Para la bola:
+-El método setLanzamiento retorna un booleano que se almacena en la variable "lanzada", ambas funcionan para indicar cuando la bola es diparada de la raqueta.
+-segurRaqueta es un método que se encarga que la bola se mantenga junto a la raqueta cuando esta se mueve o cuando la bola se pierde, esta reaparece en la posición donde se encuentra la raqueta.
+-El método movimiento, nos ayuda a determinar el movimiento de la bola y detectar la colisión con la raqueta.
+-Las variables velocidadX y velocidadY, como su nombre lo indica, determinan la velocidad que tendrá la bola en el juego y la variable golpe nos retorna un true o false dependiendo si la bola colisiona con algún objeto.
+
 
 *[Jira](https://spaceinvaderstec.atlassian.net/jira/software/projects/BREAK/boards/4)
 *[Diagrama de clases](https://lucid.app/lucidchart/ef749fe1-a87b-436e-b738-aa5054fde3f7/edit?beaconFlowId=E4B6D4BF7E0F898A&page=0_0#)
